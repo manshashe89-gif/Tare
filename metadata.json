@@ -1,0 +1,6 @@
+{
+  "name": "ሻሸመኔ ጌም",
+  "description": "Shashemene Game (ሻሸመኔ ጌም) - Full-featured Bingo web application with user authentication, interactive cards, auto-caller, daily rewards, and wallet.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
